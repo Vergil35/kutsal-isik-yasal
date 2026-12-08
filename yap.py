@@ -59,7 +59,7 @@ SARTLAR_TR = [
     ("Uygulama", ["Kutsal Işık; Kur'an-ı Kerîm, Tevrat ve İncil metinlerini ve çevirilerini kaynağıyla birlikte, internetsiz okumak için sunar. Okuma her zaman ücretsiz ve reklamsızdır. Uygulamayı kullanarak bu şartları kabul etmiş olursun."]),
     ("Metinler ve lisanslar", ["Kutsal metinler ve çeviriler kendi lisanslarıyla, değiştirilmeden kullanılır. Her metnin kaynağı ve lisansı uygulamadaki \"Kaynaklar ve lisanslar\" sayfasında yazar. Bu metinlerin hakları sahiplerine aittir."]),
     ("Kutsal Işık Artı", [[
-        "Artı; kilit ekranı ve ana ekran araçlarını, günlük ayet bildirimini ve ek temaları açar. Okuma özellikleri satın alma gerektirmez.",
+        "Artı; tüm ortam sesleri ve müziği, ışıklı ana ekran ve kilit ekranı araçlarını (widget), tüm kâğıt ve temaları açar. Kutsal kitaplar, mealler, arama, yer imleri ve içerik bölümleri satın alma gerektirmez.",
         "Seçenekler: aylık abonelik, yıllık abonelik ve tek seferlik ömür boyu satın alma. Güncel fiyat satın almadan önce uygulamada mağazadan okunarak gösterilir.",
         "Aylık ve yıllık aboneliklerde yeni abonelere 1 haftalık ücretsiz deneme sunulabilir. Deneme bitmeden iptal edersen ücret alınmaz. Deneme hakkı abonelik grubu başına bir kezdir.",
         "Ödeme, satın almayı onayladığında Apple Kimliği (ya da Google Play) hesabından alınır.",
@@ -92,7 +92,7 @@ TERMS_EN = [
     ("The app", ["Kutsal Işık presents the Quran, Torah and Gospel texts and their translations, with sources, for offline reading. Reading is always free and ad-free. By using the app you accept these terms."]),
     ("Texts and licences", ["Scriptures and translations are used unchanged under their own licences. The source and licence of each text is listed on the in-app \"Sources and licences\" page. Rights to these texts belong to their owners."]),
     ("Kutsal Işık Plus", [[
-        "Plus unlocks lock screen and home screen widgets, the daily verse notification and extra themes. Reading never requires a purchase.",
+        "Plus unlocks all ambient sounds and music, illuminated home screen and lock screen widgets, and all papers and themes. Scriptures, translations, search, bookmarks and content sections never require a purchase.",
         "Options: monthly subscription, yearly subscription and a one-time lifetime purchase. The current price is read from the store and shown in the app before you buy.",
         "New subscribers to the monthly or yearly plan may get a 1-week free trial. Cancel before the trial ends and you will not be charged. The trial is available once per subscription group.",
         "Payment is charged to your Apple ID (or Google Play) account at confirmation of purchase.",

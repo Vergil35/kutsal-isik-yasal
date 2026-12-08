@@ -14,7 +14,7 @@ Kutsal metinler ve çeviriler kendi lisanslarıyla, değiştirilmeden kullanıl�
 
 ## Kutsal Işık Artı
 
-- Artı; kilit ekranı ve ana ekran araçlarını, günlük ayet bildirimini ve ek temaları açar. Okuma özellikleri satın alma gerektirmez.
+- Artı; tüm ortam sesleri ve müziği, ışıklı ana ekran ve kilit ekranı araçlarını (widget), tüm kâğıt ve temaları açar. Kutsal kitaplar, mealler, arama, yer imleri ve içerik bölümleri satın alma gerektirmez.
 - Seçenekler: aylık abonelik, yıllık abonelik ve tek seferlik ömür boyu satın alma. Güncel fiyat satın almadan önce uygulamada mağazadan okunarak gösterilir.
 - Aylık ve yıllık aboneliklerde yeni abonelere 1 haftalık ücretsiz deneme sunulabilir. Deneme bitmeden iptal edersen ücret alınmaz. Deneme hakkı abonelik grubu başına bir kezdir.
 - Ödeme, satın almayı onayladığında Apple Kimliği (ya da Google Play) hesabından alınır.

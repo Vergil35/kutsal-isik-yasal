@@ -34,4 +34,4 @@ iOS'ta Apple'ın standart son kullanıcı lisans sözleşmesi (EULA) de geçerli
 
 ## Değişiklikler ve iletişim
 
-Şartlar değişirse güncel metin uygulamada ve bu sayfada yayımlanır. Sorular için App Store'daki uygulama sayfasında yer alan geliştirici bağlantılarını kullanabilirsin.
+Şartlar değişirse güncel metin uygulamada ve bu sayfada yayımlanır. Sorular için: mailto:alper_tokgoz_35@hotmail.com

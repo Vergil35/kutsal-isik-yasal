@@ -14,7 +14,7 @@ Hiçbir kişisel veri toplamıyoruz. Uygulamada hesap, kayıt, reklam, analiz ya
 
 Aşağıdakiler yalnız senin cihazında saklanır ve bize ulaşmaz:
 
-- Okuma tercihlerin (çeviri, yazı boyutu, dil, gelenek), yer imlerin ve notların.
+- Okuma tercihlerin (çeviri, yazı boyutu, dil, din), yer imlerin ve notların.
 - Ana ekran ve kilit ekranı araçlarının gösterdiği önümüzdeki günlerin ayetleri ile abonelik durumunun kısa bir özeti (araçlar uygulama kapalıyken de çalışsın diye).
 - Bildirim ve hatırlatma saatlerin.
 
@@ -38,4 +38,4 @@ Bu politika değişirse güncel metin uygulamada ve bu sayfada yayımlanır; tar
 
 ## İletişim
 
-Sorular ve hata bildirimleri için App Store'daki uygulama sayfasında yer alan geliştirici bağlantılarını kullanabilirsin.
+Sorular ve hata bildirimleri için: mailto:alper_tokgoz_35@hotmail.com

@@ -4,6 +4,8 @@ import html, pathlib
 KOK = pathlib.Path(__file__).parent
 TARIH_TR = "8 Aralık 2026"
 TARIH_EN = "December 8, 2026"
+EPOSTA = "alper_tokgoz_35@hotmail.com"
+POSTA = f'<a href="mailto:{EPOSTA}">{EPOSTA}</a>'
 EULA = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
 
 STIL = """
@@ -17,8 +19,8 @@ nav a{margin-right:14px}li{margin:.3em 0}footer{margin-top:48px;border-top:1px s
 """
 
 def sayfa(dosya, dil, baslik, govde):
-    nav_tr = '<a href="index.html">Kutsal Işık</a><a href="gizlilik.html">Gizlilik</a><a href="sartlar.html">Kullanım şartları</a><a href="privacy.html">English</a>'
-    nav_en = '<a href="index.html">Kutsal Işık</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms of Use</a><a href="gizlilik.html">Türkçe</a>'
+    nav_tr = '<a href="index.html">Kutsal Işık</a><a href="gizlilik.html">Gizlilik</a><a href="sartlar.html">Kullanım şartları</a><a href="destek.html">Destek</a><a href="privacy.html">English</a>'
+    nav_en = '<a href="index.html">Kutsal Işık</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms of Use</a><a href="support.html">Support</a><a href="gizlilik.html">Türkçe</a>'
     nav = nav_tr if dil == "tr" else nav_en
     (KOK / dosya).write_text(f"""<!doctype html>
 <html lang="{dil}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -43,7 +45,7 @@ def bolumler(liste):
 GIZLILIK_TR = [
     ("Topladığımız veriler", ["Hiçbir kişisel veri toplamıyoruz. Uygulamada hesap, kayıt, reklam, analiz ya da takip aracı yoktur. Sunucumuz yoktur; uygulama bize hiçbir bilgi göndermez."]),
     ("Cihazında kalan bilgiler", ["Aşağıdakiler yalnız senin cihazında saklanır ve bize ulaşmaz:", [
-        "Okuma tercihlerin (çeviri, yazı boyutu, dil, gelenek), yer imlerin ve notların.",
+        "Okuma tercihlerin (çeviri, yazı boyutu, dil, din), yer imlerin ve notların.",
         "Ana ekran ve kilit ekranı araçlarının gösterdiği önümüzdeki günlerin ayetleri ile abonelik durumunun kısa bir özeti (araçlar uygulama kapalıyken de çalışsın diye).",
         "Bildirim ve hatırlatma saatlerin.",
     ], "Uygulamayı sildiğinde bu bilgiler de silinir. Fotoğraflar arşivine yalnız sen istediğinde duvar kâğıdı kaydedilir; uygulama fotoğraflarını okumaz."]),
@@ -51,7 +53,7 @@ GIZLILIK_TR = [
     ("Bildirimler", ["Günlük ayet ve özel gün hatırlatmaları isteğe bağlıdır ve tamamen cihazda zamanlanır. İzni istediğin zaman telefon ayarlarından kapatabilirsin."]),
     ("Çocuklar", ["Uygulama çocuklar dahil kimseden kişisel veri toplamaz."]),
     ("Değişiklikler", ["Bu politika değişirse güncel metin uygulamada ve bu sayfada yayımlanır; tarih yenilenir."]),
-    ("İletişim", ["Sorular ve hata bildirimleri için App Store'daki uygulama sayfasında yer alan geliştirici bağlantılarını kullanabilirsin."]),
+    ("İletişim", [f"Sorular ve hata bildirimleri için: {POSTA}"]),
 ]
 
 # ---------------- Kullanım şartları (TR) ----------------
@@ -71,13 +73,13 @@ SARTLAR_TR = [
     ]]),
     ("Sorumluluk", ["Uygulama olduğu gibi sunulur. Metinlerin doğru aktarılması için özen gösteririz. Uygulama dinî yorum ya da fetva vermez."]),
     ("Apple kullanıcıları", [f'iOS\'ta Apple\'ın standart son kullanıcı lisans sözleşmesi (EULA) de geçerlidir: <a href="{EULA}">{EULA}</a>']),
-    ("Değişiklikler ve iletişim", ["Şartlar değişirse güncel metin uygulamada ve bu sayfada yayımlanır. Sorular için App Store'daki uygulama sayfasında yer alan geliştirici bağlantılarını kullanabilirsin."]),
+    ("Değişiklikler ve iletişim", ["Şartlar değişirse güncel metin uygulamada ve bu sayfada yayımlanır. Sorular için: " + POSTA]),
 ]
 
 PRIVACY_EN = [
     ("Data we collect", ["We collect no personal data. The app has no accounts, sign-up, ads, analytics or tracking. We run no servers; the app sends us nothing."]),
     ("Information stored on your device", ["The following stays on your device only and never reaches us:", [
-        "Your reading preferences (translation, text size, language, tradition), bookmarks and notes.",
+        "Your reading preferences (translation, text size, language, religion), bookmarks and notes.",
         "The verses for the coming days shown by home screen and lock screen widgets, plus a short summary of your purchase status (so widgets work while the app is closed).",
         "Your notification and reminder times.",
     ], "Deleting the app deletes this information. A wallpaper is saved to your photo library only when you ask; the app does not read your photos."]),
@@ -85,7 +87,7 @@ PRIVACY_EN = [
     ("Notifications", ["Daily verse and special-day reminders are optional and scheduled entirely on your device. You can turn them off at any time in your phone settings."]),
     ("Children", ["The app collects no personal data from anyone, including children."]),
     ("Changes", ["If this policy changes, the updated text is published in the app and on this page with a new date."]),
-    ("Contact", ["For questions or bug reports, please use the developer links on the app's App Store page."]),
+    ("Contact", [f"For questions or bug reports: {POSTA}"]),
 ]
 
 TERMS_EN = [
@@ -104,7 +106,7 @@ TERMS_EN = [
     ]]),
     ("Disclaimer", ["The app is provided as is. We take care to present texts accurately. The app does not give religious rulings or interpretations."]),
     ("Apple users", [f'On iOS, Apple\'s standard End User License Agreement (EULA) also applies: <a href="{EULA}">{EULA}</a>']),
-    ("Changes and contact", ["If these terms change, the updated text is published in the app and on this page. For questions, please use the developer links on the app's App Store page."]),
+    ("Changes and contact", ["If these terms change, the updated text is published in the app and on this page. For questions: " + POSTA]),
 ]
 
 sayfa("gizlilik.html", "tr", "Gizlilik Politikası",
@@ -115,11 +117,32 @@ sayfa("privacy.html", "en", "Privacy Policy",
       f"<h1>Privacy Policy</h1><p class=ust>Last updated: {TARIH_EN}</p><p>Kutsal Işık is made for reading scripture offline on your device. We have no interest in identifying you, tracking you or selling information about you.</p>" + bolumler(PRIVACY_EN))
 sayfa("terms.html", "en", "Terms of Use",
       f"<h1>Terms of Use</h1><p class=ust>Last updated: {TARIH_EN}</p>" + bolumler(TERMS_EN))
+DESTEK_TR = [
+    ("İletişim", [f"Soru, öneri ve hata bildirimleri için e-posta: {POSTA}. Genellikle birkaç gün içinde yanıt veririz."]),
+    ("Abonelik ve satın almalar", [[
+        "Aboneliğini iPhone'da Ayarlar > [adın] > Abonelikler bölümünden görebilir, değiştirebilir ya da iptal edebilirsin.",
+        "Satın alımlarını yeni bir cihazda uygulamada Ayarlar > Abonelik > Satın alımları geri yükle ile geri getirebilirsin.",
+        "İade talepleri Apple tarafından değerlendirilir: reportaproblem.apple.com",
+    ]]),
+    ("Widget", ["Ana ekranı basılı tut > Düzenle > Widget Ekle > \"Kutsal Işık\". Kilit ekranı için kilit ekranını basılı tut > Özelleştir > Kilit Ekranı > widget alanı."]),
+]
+SUPPORT_EN = [
+    ("Contact", [f"For questions, suggestions and bug reports, email: {POSTA}. We usually reply within a few days."]),
+    ("Subscriptions and purchases", [[
+        "View, change or cancel your subscription on iPhone in Settings > [your name] > Subscriptions.",
+        "Restore purchases on a new device in the app under Settings > Subscription > Restore purchases.",
+        "Refund requests are handled by Apple: reportaproblem.apple.com",
+    ]]),
+    ("Widget", ["Touch and hold the Home Screen > Edit > Add Widget > \"Kutsal Işık\". For the Lock Screen: touch and hold the Lock Screen > Customize > Lock Screen > widget area."]),
+]
+sayfa("destek.html", "tr", "Destek", "<h1>Destek</h1>" + bolumler(DESTEK_TR))
+sayfa("support.html", "en", "Support", "<h1>Support</h1>" + bolumler(SUPPORT_EN))
 sayfa("index.html", "tr", "Kutsal Işık",
       "<h1>Kutsal Işık</h1><p>Kur'an-ı Kerîm, Tevrat ve İncil'i internetsiz, kaynağıyla oku. Kilit ekranında günün ayeti.</p>"
       "<ul><li><a href=\"gizlilik.html\">Gizlilik Politikası</a> · <a href=\"privacy.html\">Privacy Policy</a></li>"
       "<li><a href=\"sartlar.html\">Kullanım Şartları</a> · <a href=\"terms.html\">Terms of Use</a></li></ul>"
-      "<h2>Destek / Support</h2><p>Abonelik: iOS Ayarlar > Apple Kimliği > Abonelikler. Satın alımları uygulamada Ayarlar > Abonelik > Satın alımları geri yükle ile geri yükleyebilirsin.</p>"
+      "<h2>Destek / Support</h2><p><a href=\"destek.html\">Destek</a> · <a href=\"support.html\">Support</a> · " + POSTA + "</p>"
+      "<p>Abonelik: iOS Ayarlar > Apple Kimliği > Abonelikler. Satın alımları uygulamada Ayarlar > Abonelik > Satın alımları geri yükle ile geri yükleyebilirsin.</p>"
       "<p>Subscriptions: iOS Settings > Apple ID > Subscriptions. Restore purchases in the app under Settings > Subscription.</p>")
 
 # Uygulamaya gömülen markdown (docs/gizlilik.md, docs/sartlar.md) için de aynı içerik:
